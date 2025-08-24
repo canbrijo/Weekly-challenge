@@ -1,0 +1,11 @@
+# Create an empty dictionary
+person = {}
+
+# Get user input
+person['name'] = input("Enter your name: ")
+person['age'] = int(input("Enter your age: "))
+person['favorite_color'] = input("Enter your favorite color: ")
+
+# Print dictionary
+print("Here is the information you entered:")
+print(person)
